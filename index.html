@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aditya Pratama — Portofolio & Biodata</title>
+<meta name="description" content="Portofolio Aditya Pratama, mahasiswa Teknik Informatika dan calon web developer.">
+<meta property="og:title" content="Aditya Pratama — Portofolio & Biodata">
+<meta property="og:description" content="Kenali saya lebih dekat: pendidikan, keahlian, proyek, dan kontak.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="bar" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap"><nav aria-label="Navigasi utama">
+    <a class="logo" href="#beranda" id="logo">AP.</a>
+    <div class="links" id="links"></div>
+    <div style="display:flex;gap:8px">
+      <button class="icon" id="theme" aria-label="Ganti mode terang/gelap">🌓</button>
+      <button class="icon" id="menuBtn" aria-label="Buka menu" aria-expanded="false">☰</button>
+    </div>
+  </nav></div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="beranda"><div class="wrap">
+  <div class="rv">
+    <span class="eyebrow">Halo, saya</span>
+    <h1 id="name"></h1>
+    <div class="hi" aria-live="off"><span id="typed"></span><span class="caret" aria-hidden="true"></span></div>
+    <div class="cta">
+      <a class="btn" href="#akses">Minta Akses Data</a>
+      <a class="btn ghost priv" id="cv" href="#">Unduh CV</a>
+      <button class="btn ghost" id="share" type="button">Bagikan</button>
+    </div>
+  </div>
+  <div class="avatar rv" id="avatar" role="img" aria-label="Foto profil (placeholder inisial nama)"></div>
+</div></section>
+
+<!-- TENTANG -->
+<section id="tentang"><div class="wrap">
+  <span class="eyebrow">Tentang</span><h2 class="title">Sedikit tentang saya</h2>
+  <div class="about">
+    <div class="card rv"><p id="about" style="margin:0;font-size:1.05rem"></p></div>
+    <div class="card rv"><dl id="personal"></dl></div>
+  </div>
+</div></section>
+
+<!-- PENDIDIKAN & PENGALAMAN -->
+<section id="perjalanan" class="priv"><div class="wrap">
+  <span class="eyebrow">Perjalanan</span><h2 class="title">Pendidikan &amp; pengalaman</h2>
+  <div class="tl2">
+    <div class="rv"><h3>🎓 Pendidikan</h3><div class="tl" id="edu"></div></div>
+    <div class="rv"><h3>💼 Pengalaman</h3><div class="tl" id="exp"></div></div>
+  </div>
+</div></section>
+
+<!-- KEAHLIAN -->
+<section id="keahlian" class="priv"><div class="wrap">
+  <span class="eyebrow">Keahlian</span><h2 class="title">Yang saya kuasai</h2>
+  <div class="skills rv" id="skills"></div>
+  <div class="badges rv" id="badges"></div>
+</div></section>
+
+<!-- PROYEK -->
+<section id="proyek" class="priv"><div class="wrap">
+  <span class="eyebrow">Karya</span><h2 class="title">Proyek pilihan</h2>
+  <div class="filters" id="filters" role="group" aria-label="Filter kategori"></div>
+  <div class="grid" id="projects"></div>
+</div></section>
+
+<!-- PRESTASI -->
+<section id="prestasi" class="priv"><div class="wrap">
+  <span class="eyebrow">Penghargaan</span><h2 class="title">Prestasi &amp; sertifikat</h2>
+  <div class="ach" id="ach"></div>
+  <div class="hobby" id="hobby"></div>
+</div></section>
+
+<!-- KONTAK -->
+<!-- AKSES: minta izin & masukkan kode -->
+<section id="akses"><div class="wrap">
+  <span class="eyebrow">Akses terbatas</span><h2 class="title">Data lengkap bersifat privat</h2>
+  <div class="contact">
+    <form class="card rv" id="reqForm">
+      <h3 style="font-size:1.2rem">1. Minta izin</h3>
+      <p style="margin:0;color:var(--muted)">Ceritakan siapa Anda dan keperluannya. Jika disetujui, kode akses dikirim ke Anda.</p>
+      <label>Nama<input name="n" required autocomplete="name"></label>
+      <label>Keperluan<input name="k" required placeholder="mis. rekrutmen, kolaborasi"></label>
+      <button class="btn" type="submit">Minta izin via WhatsApp</button>
+    </form>
+    <form class="card rv" id="codeForm">
+      <h3 style="font-size:1.2rem">2. Sudah punya kode?</h3>
+      <label>Kode akses<input name="kode" type="password" required autocomplete="off"></label>
+      <button class="btn" type="submit">🔓 Buka data lengkap</button>
+      <button class="btn ghost priv" id="relock" type="button">🔒 Kunci kembali</button>
+      <p class="hint" id="hint"></p>
+    </form>
+  </div>
+</div></section>
+
+<section id="kontak" class="priv"><div class="wrap">
+  <span class="eyebrow">Kontak</span><h2 class="title">Mari terhubung</h2>
+  <div class="contact">
+    <div class="card rv">
+      <p style="margin:0;color:var(--muted)">Terbuka untuk magang, kolaborasi, dan proyek freelance.</p>
+      <div class="soc" id="soc"></div>
+      <div class="extra"><button class="btn ghost" id="copyMail" type="button">📋 Salin Email</button></div>
+      <p class="eyebrow" style="margin:22px 0 8px">QR code biodata</p>
+      <div id="qr" aria-label="QR code tautan biodata"></div>
+    </div>
+    <form class="card rv" id="form">
+      <label>Nama<input name="n" required autocomplete="name"></label>
+      <label>Pesan<textarea name="m" rows="5" required></textarea></label>
+      <button class="btn" type="submit">Kirim lewat WhatsApp</button>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="views" role="status">👁️ Dilihat sebanyak <b id="count">0</b> kali</div><small class="note" id="countNote"></small><p style="margin:22px 0 0">© <span id="year"></span> <span id="fname"></span>. Dibuat dengan ♥ dan secangkir kopi.</p></div></footer>
+<button class="icon" id="top" aria-label="Kembali ke atas">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
