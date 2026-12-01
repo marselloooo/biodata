@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marsello · Profil</title>
+<meta name="description" content="Profil singkat Raka Pradipta. Informasi lengkap tersedia atas izin.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo"><i>M</i>Marsello</div>
+<nav><a href="#profil">Profil</a><a href="#akses">Akses</a><button class="ib" id="th" aria-label="Ganti tema">Tema</button></nav></header>
+
+<div class="hero">
+  <div>
+    <p class="eyebrow">Computer Engineering </p>
+    <h1>Profil singkat.<br></em></h1>
+    <p class="lead">Halaman ini hanya memuat informasi umum. Ajukan permintaan untuk melihat semua data. </p>
+    <div class="row"><button class="btn" id="bReq">Ajukan Permintaan Akses</button><a class="btn o" href="#akses">Saya punya kode</a></div>
+  </div>
+  <div class="pw">
+    <figure class="ph" id="ph"><svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><circle cx="50" cy="36" r="18"/><path d="M14 98c0-22 16-36 36-36s36 14 36 36z"/></svg></figure>
+    <div class="chip c1"><span>📍</span><div>Sumatera Selatan<small>Indonesia</small></div></div>
+    <div class="chip c2"><span>💻</span><div>Web Developer<small>Terbuka untuk proyek</small></div></div>
+  </div>
+</div>
+</div>
+
+<div class="wrap"><section id="profil" style="padding-top:20px"><div class="sh"><span>01</span><h2>Informasi Umum</h2></div>
+<div class="info">
+<div class="ic"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><small>Domisili</small><b>Sumatera Selatan, Indonesia</b></div>
+<div class="ic"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></i><small>Bahasa</small><b>Indonesia </b></div>
+</div></section></div>
+
+<div class="band"><div class="wrap"><section><blockquote>Pelan tapi pasti, tumbuh di waktu sendiri.</blockquote></section></div></div>
+
+<div class="wrap"><section id="akses"><div class="sh"><span>02</span><h2>Akses Terbatas</h2></div>
+<div class="vault" id="vault">
+ <div class="vh"><div class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
+  <div><b>Brankas Data Pribadi</b><small>Terenkripsi · hanya terbuka dengan kode dari saya</small></div>
+  <span class="st" id="st" role="status">🔒 Terkunci</span></div>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><h3>Minta izin</h3><p>Ceritakan siapa Anda dan keperluannya. Jika disetujui, kode akses akan dikirim lewat WhatsApp.</p>
+   <form id="reqForm"><input name="n" placeholder="Nama Anda" required autocomplete="name" aria-label="Nama"><input name="k" placeholder="Keperluan, mis. rekrutmen atau kolaborasi" required aria-label="Keperluan"><button class="btn" type="submit">Minta izin via WhatsApp</button></form></div>
+  <div class="step"><div class="num">2</div><h3>Masukkan kode</h3><p>Sudah punya kode? Masukkan di sini untuk membuka seluruh data.</p>
+   <form id="codeForm"><div class="pin"><input id="cIn" type="password" placeholder="Kode akses" autocomplete="off" required aria-label="Kode akses"><button type="button" id="eye">Lihat</button></div>
+    <button class="btn" type="submit" id="cGo">Buka brankas</button>
+    <div class="dots" aria-label="Percobaan gagal"><i></i><i></i><i></i><i></i><i></i><span style="margin-left:6px">Batas 5 percobaan</span></div><div class="msg" id="cMsg" role="status"></div></form></div>
+ </div>
+ <div class="prog" id="prog"><i></i></div>
+ <div id="open"><div class="bar2"><span>Sesi berakhir dalam <b id="tm">10:00</b></span><button class="btn o" id="relock" type="button" style="padding:9px 18px">🔒 Kunci kembali</button></div>
+  <div class="tabs" id="tabs" role="tablist"></div><div id="panels"></div></div>
+</div></section>
+
+<footer><span>© <span id="yr"></span> Mslloo11 </span><span id="vw"><b id="cnt">0</b> kunjungan </span></footer>
+</div>
+
+<div id="toast" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
